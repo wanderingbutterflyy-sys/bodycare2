@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>face, body, hair</title>
+<meta name="claude:search" content="A soft pink Sunday self-care checklist for body, hair and skin. Tick off steps like body exfoliator, shampoo and face mask, add your own, and track progress.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbeef0;--cardA:#fdf3f6;--cardB:#f6dce4; --ink:#3b2530; --muted:#9a7e8a; --rose:#c95d86; --tint:#fbe6ee; --line:#efd3dd; --box:#fff;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#2a1620;--cardA:#3a1f2b;--cardB:#2f1923;--ink:#fbe6ee;--muted:#b98ea1;--rose:#e57ba2;--tint:#3a2230;--line:#51303f;--box:#2c1a24;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#2a1620;--cardA:#3a1f2b;--cardB:#2f1923;--ink:#fbe6ee;--muted:#b98ea1;--rose:#e57ba2;--tint:#3a2230;--line:#51303f;--box:#2c1a24;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;line-height:1.5;padding:32px 20px 64px}
+.wrap{max-width:520px;margin:0 auto}
+body{padding-top:40px}
+.grid{max-width:520px}
+.card{background:linear-gradient(170deg,var(--cardA),var(--cardB));border-radius:28px;padding:30px 24px 26px;box-shadow:0 10px 30px rgba(201,93,134,.14)}
+h2,.tag{font-family:'Lora',Georgia,serif}
+h2{font-style:italic;font-weight:500;font-size:1.9rem;text-align:center;margin:0}
+.sparkle{text-align:center;letter-spacing:.35em;margin:8px 0 18px}
+.tag{font-style:italic;font-size:1.1rem;padding:3px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--box)}
+details{padding-bottom:14px;border-bottom:1.5px dotted var(--line)}
+details:last-of-type{border-bottom:0}
+.cb:checked+.box{content:"♥"}
+.box{border-radius:50%}
+.reset{display:block;margin:14px auto 0}
+h2{font-size:1.35rem;font-weight:600;margin:4px 0 14px}
+.overall{display:flex;align-items:center;gap:12px;margin-bottom:18px;color:var(--muted);font-size:.9rem}
+.bar{flex:1;height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--rose);transition:width .3s}
+details{margin-bottom:18px}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:3px 0}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▾";font-size:.8rem;color:var(--muted);transition:transform .15s}
+details:not([open]) summary::before{transform:rotate(-90deg)}
+.tag{background:var(--tint);border-radius:5px;padding:1px 9px;font-size:.92rem}
+.n{color:var(--muted);font-size:.82rem}
+summary:focus-visible,.x:focus-visible,.addbtn:focus-visible,input:focus-visible,.cb:focus-visible+.box,.reset:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+ul{list-style:none;margin:6px 0 0;padding:0 0 0 22px}
+li{display:flex;align-items:center;gap:4px}
+label{display:flex;align-items:center;gap:12px;flex:1;padding:6px 0;cursor:pointer;font-size:.95rem}
+.cb{position:absolute;opacity:0;width:0;height:0}
+.box{flex:none;width:18px;height:18px;border:1.5px solid var(--line);border-radius:4px;background:var(--box);display:grid;place-items:center;transition:background .15s,border-color .15s}
+.box::after{content:"";width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) scale(0);margin-top:-2px;transition:transform .15s}
+.cb:checked+.box{background:var(--rose);border-color:var(--rose)}
+.cb:checked+.box::after{transform:rotate(45deg) scale(1)}
+.cb:checked~.txt{color:var(--muted);text-decoration:line-through}
+.x{background:none;border:0;color:var(--muted);font-size:1rem;cursor:pointer;padding:2px 8px;opacity:0}
+li:hover .x,.x:focus-visible{opacity:1}
+@media(hover:none){.x{opacity:.6}}
+.add{display:flex;gap:8px;padding:6px 0 0 22px}
+.add input{flex:1;min-width:0;font:inherit;font-size:.9rem;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line);padding:5px 2px}
+.add input::placeholder{color:var(--muted)}
+.addbtn,.reset{font:inherit;font-size:.85rem;color:var(--rose);background:none;border:1px solid var(--line);border-radius:999px;padding:4px 14px;cursor:pointer}
+.addbtn:hover,.reset:hover{background:var(--tint)}
+.reset{margin-top:6px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="grid">
+
+    <section class="card" aria-labelledby="ft">
+      <h2 id="ft">🎀 face, body, hair 🎀</h2>
+      <div class="sparkle" aria-hidden="true">🌸 ౨ৎ 🛁 ౨ৎ 🌸</div>
+      <div class="overall"><span id="overall">0 of 0 done</span><div class="bar" aria-hidden="true"><i id="fill"></i></div></div>
+      <div id="groups"></div>
+      <button class="reset" id="reset">↺ reset</button>
+    </section>
+  </div>
+</div>
+
+<script>
+const DEFAULT = {
+  bodycare: ["body exfoliator","body wash","epilate/shave","lotion"],
+  haircare: ["cleansing shampoo","fortifying shampoo","conditioner","hair mask","leave-in conditioner"],
+  skincare: ["facial exfoliator","cleanser","face mask","moisturiser"]
+};
+let state = {};
+for (const g in DEFAULT) state[g] = DEFAULT[g].map(n=>({n,d:false}));
+try { const s = JSON.parse(localStorage.getItem("sunday-reset-v1")); if (s) state = s; } catch(e){}
+const open = {};
+const EMOJI = {bodycare:"🛁",haircare:"🎀",skincare:"🧴"};
+const save = () => { try { localStorage.setItem("sunday-reset-v1", JSON.stringify(state)); } catch(e){} };
+const root = document.getElementById("groups");
+
+function render(){
+  root.querySelectorAll("details").forEach(d => open[d.dataset.g] = d.open);
+  root.innerHTML = "";
+  for (const g in state){
+    const items = state[g];
+    const det = document.createElement("details");
+    det.dataset.g = g; det.open = open[g] !== false;
+    const sum = document.createElement("summary");
+    const tag = document.createElement("span"); tag.className="tag"; tag.textContent=(EMOJI[g]||"🌷")+" "+g;
+    const n = document.createElement("span"); n.className="n";
+    n.textContent = items.filter(i=>i.d).length + "/" + items.length;
+    sum.append(tag,n); det.appendChild(sum);
+
+    const ul = document.createElement("ul");
+    items.forEach((s,i)=>{
+      const li = document.createElement("li");
+      const lb = document.createElement("label");
+      const cb = document.createElement("input"); cb.type="checkbox"; cb.className="cb"; cb.checked=s.d;
+      cb.addEventListener("change",()=>{ s.d=cb.checked; save(); render(); });
+      const box = document.createElement("span"); box.className="box";
+      const t = document.createElement("span"); t.className="txt"; t.textContent=s.n;
+      lb.append(cb,box,t);
+      const x = document.createElement("button"); x.className="x"; x.textContent="×"; x.setAttribute("aria-label","Remove "+s.n);
+      x.addEventListener("click",()=>{ items.splice(i,1); save(); render(); });
+      li.append(lb,x); ul.appendChild(li);
+    });
+    det.appendChild(ul);
+
+    const add = document.createElement("div"); add.className="add";
+    const inp = document.createElement("input"); inp.type="text"; inp.placeholder="add a step"; inp.maxLength=40; inp.setAttribute("aria-label","Add a step to "+g);
+    const btn = document.createElement("button"); btn.className="addbtn"; btn.textContent="+ add";
+    const go = ()=>{ const v=inp.value.trim(); if(!v) return; items.push({n:v,d:false}); save(); render(); };
+    btn.addEventListener("click",go);
+    inp.addEventListener("keydown",e=>{ if(e.key==="Enter") go(); });
+    add.append(inp,btn); det.appendChild(add);
+    root.appendChild(det);
+  }
+  const all = Object.values(state).flat();
+  const done = all.filter(i=>i.d).length;
+  document.getElementById("overall").textContent = done + " of " + all.length + " done";
+  document.getElementById("fill").style.width = all.length ? done/all.length*100+"%" : "0%";
+}
+document.getElementById("reset").addEventListener("click",()=>{
+  Object.values(state).flat().forEach(i=>i.d=false); save(); render();
+});
+render();
+</script>
+</body>
+</html>
